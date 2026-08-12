@@ -1,0 +1,38 @@
+Change Footprint: Footprint Not Found CON2
+Change Footprint: Footprint Not Found SW4B
+Change Footprint: Footprint Not Found SW4B
+Add Component: Footprint Not Found CON2
+Added Component: Designator=KF1(Con 2 KF301 5.08)
+Add component (AddParameter): Name = "Chung_Loai"; Value = "C?m"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Don_Vi"; Value = "Con"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ghi_Chu"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kieu_Chan"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ma_Hang"; Value = "MH000987"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ten_Linh_Kien"; Value = "CON 2 KF301-2P 5.08MM Xanh Duong"; VariantName = "[No Variations]"
+Added Component: Designator=KF2(Con 2 KF301 5.08)
+Add component (AddParameter): Name = "Chung_Loai"; Value = "C?m"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Don_Vi"; Value = "Con"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ghi_Chu"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kieu_Chan"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ma_Hang"; Value = "MH000987"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ten_Linh_Kien"; Value = "CON 2 KF301-2P 5.08MM Xanh Duong"; VariantName = "[No Variations]"
+Add Component: Footprint Not Found QTO-92
+Add Pin To Net: Unknown Pin: Pin JP6-1
+Add Pin To Net: Unknown Pin: Pin JP6-2
+Added Pin To Net: NetName=GND Pin=KF1-1
+Added Pin To Net: NetName=+12 Pin=KF1-2
+Added Pin To Net: NetName=GND Pin=KF2-1
+Added Pin To Net: NetName=+12 Pin=KF2-2
+Add Pin To Net: Unknown Pin: Pin Q3-1
+Add Pin To Net: Unknown Pin: Pin Q3-2
+Add Pin To Net: Unknown Pin: Pin Q3-3
+Added Member To Class: ClassName=So_do_nguyen_ly Member=Component C3 47uF
+Added Member To Class: ClassName=So_do_nguyen_ly Member=Component D4 4148
+Add Class Member: Failed to add class member : Component JP6 nguon_5V
+Added Member To Class: ClassName=So_do_nguyen_ly Member=Component KF1 CON 2 KF301
+Added Member To Class: ClassName=So_do_nguyen_ly Member=Component KF2 CON 2 KF301
+Add Class Member: Failed to add class member : Component Q3 C9014
+Added Member To Class: ClassName=So_do_nguyen_ly Member=Component R6 10K
+Added Member To Class: ClassName=So_do_nguyen_ly Member=Component R8 47K
+Added Member To Class: ClassName=So_do_nguyen_ly Member=Component R11 3k
+Added Room: Name=So_do_nguyen_ly

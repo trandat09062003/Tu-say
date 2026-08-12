@@ -1,0 +1,26 @@
+Removed Pin From Net: NetName=GND Pin=Q1-1
+Removed Pin From Net: NetName=NetD1_1 Pin=Q1-3
+Removed Pin From Net: NetName=GND Pin=Q2-1
+Removed Pin From Net: NetName=NetD2_1 Pin=Q2-3
+Change Footprint: Footprint Not Found CON2
+Change Component Footprint: Designator=Q1 Old Footprint=QTO-92 New Footprint=TO92
+Change Component Footprint: Designator=Q2 Old Footprint=QTO-92 New Footprint=TO92
+Change Footprint: Footprint Not Found SW4B
+Change Footprint: Footprint Not Found SW4B
+Change Component Comment : Designator=Q1 Old Comment=C9014 New Comment=A1015
+Change Component Comment : Designator=Q2 Old Comment=C9014 New Comment=A1015
+Change component parameters: Designator = "Q1" ("Q1"); Footprint = "QTO-92"; UniqueID = "\AYOEGQMR" ("\AYOEGQMR")
+Change component parameters (AddParameter): Name = "Value"; Value = "A1015"; VariantName = "[No Variations]"
+Change component parameters: Designator = "Q2" ("Q2"); Footprint = "QTO-92"; UniqueID = "\TADKSAUK" ("\TADKSAUK")
+Change component parameters (AddParameter): Name = "Value"; Value = "A1015"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=NetD1_1 Pin=Q1-1
+Added Pin To Net: NetName=GND Pin=Q1-2
+Added Pin To Net: NetName=NetD2_1 Pin=Q2-1
+Added Pin To Net: NetName=GND Pin=Q2-2
+Added Pin To Net: NetName=NetQ1_3 Pin=Q1-3
+Added Pin To Net: NetName=NetQ1_3 Pin=R1-1
+Added Net: Name=NetQ1_3
+Added Pin To Net: NetName=NetQ2_3 Pin=Q2-3
+Added Pin To Net: NetName=NetQ2_3 Pin=R2-1
+Added Net: Name=NetQ2_3
+Added Room: Name=So_do_nguyen_ly

@@ -1,0 +1,35 @@
+Removed Pin From Net: NetName=GND Pin=U1-2
+Removed Member From Class: ClassName=So_do_nguyen_ly Member=JP1
+Removed Member From Class: ClassName=So_do_nguyen_ly Member=JP3
+Change Footprint: Footprint Not Found CON2
+Change Footprint: Footprint Not Found SW4B
+Change Footprint: Footprint Not Found SW4B
+Added Component: Designator=KF4(Con 2 KF301 5.08)
+Add component (AddParameter): Name = "Chung_Loai"; Value = "C?m"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Don_Vi"; Value = "Con"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ghi_Chu"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kieu_Chan"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ma_Hang"; Value = "MH000987"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ten_Linh_Kien"; Value = "CON 2 KF301-2P 5.08MM Xanh Duong"; VariantName = "[No Variations]"
+Added Component: Designator=KF5(Con 2 KF301 5.08)
+Add component (AddParameter): Name = "Chung_Loai"; Value = "C?m"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Don_Vi"; Value = "Con"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ghi_Chu"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kieu_Chan"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ma_Hang"; Value = "MH000987"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ten_Linh_Kien"; Value = "CON 2 KF301-2P 5.08MM Xanh Duong"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=NetKF4_1 Pin=KF4-1
+Added Pin To Net: NetName=NetKF4_1 Pin=RL1-3
+Added Net: Name=NetKF4_1
+Added Pin To Net: NetName=NetKF4_2 Pin=KF4-2
+Added Pin To Net: NetName=NetKF4_2 Pin=RL1-1
+Added Net: Name=NetKF4_2
+Added Pin To Net: NetName=NetKF5_1 Pin=KF5-1
+Added Pin To Net: NetName=NetKF5_1 Pin=RL2-3
+Added Net: Name=NetKF5_1
+Added Pin To Net: NetName=NetKF5_2 Pin=KF5-2
+Added Pin To Net: NetName=NetKF5_2 Pin=RL2-1
+Added Net: Name=NetKF5_2
+Added Member To Class: ClassName=So_do_nguyen_ly Member=Component KF4 CON 2 KF301
+Added Member To Class: ClassName=So_do_nguyen_ly Member=Component KF5 CON 2 KF301
+Added Room: Name=So_do_nguyen_ly

@@ -1,0 +1,11 @@
+Change Footprint: Footprint Not Found CON2
+Change Footprint: Footprint Not Found SW4B
+Change Footprint: Footprint Not Found SW4B
+Added Component: Designator=Q3(TO92)
+Add component (AddParameter): Name = "Value"; Value = "A1015"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=NetD4_1 Pin=Q3-1
+Added Pin To Net: NetName=GND Pin=Q3-2
+Added Pin To Net: NetName=NetQ3_3 Pin=Q3-3
+Added Pin To Net: NetName=NetQ3_3 Pin=R9-1
+Added Net: Name=NetQ3_3
+Added Member To Class: ClassName=So_do_nguyen_ly Member=Component Q3 A1015

@@ -1,0 +1,54 @@
+=============================================================================
+BẢN ĐỒ NỐI CHÂN & CẤU TRÚC PHẦN CỨNG TỦ SẤY THÔNG MINH
+=============================================================================
+
+1. MẠCH ĐIỀU KHIỂN CHÍNH (ESP1_CONTROL - I2C SLAVE 0x08 - WIFI OFF)
+-----------------------------------------------------------------------------
+Chức năng linh kiện  | Chân cắm ESP32 DOIT | Trạng thái kích hoạt / Ghi chú
+-----------------------------------------------------------------------------
+Kích Triac Sấy (PWM) | D26 (GPIO 26)       | Active HIGH (Mức 1 mở Triac & LED1)
+Relay Quạt (FAN)     | D14 (GPIO 14)       | Active LOW  (Mức 0 để BẬT quạt)
+Còi báo (BIP)        | D15 (GPIO 15)       | Active LOW  (Mức 0 để KÊU còi)
+Xung Zero-Cross      | D27 (GPIO 27)       | Tín hiệu ngắt từ PC817 (220V)
+Nút Tăng (UP1)       | D33 (GPIO 33)       | Active LOW  (Nhấn nối GND)
+Nút Giảm (DOWN1)     | D32 (GPIO 32)       | Active LOW  (Nhấn nối GND)
+Cảm biến DS18B20     | D4  (GPIO 4)        | Kỹ thuật số DIGITAL 1-WIRE (Jumper D35 ➔ D4)
+Giao tiếp SDA (JP2)  | D21 (GPIO 21)       | Đường I2C Data ➔ Nối D13 của ESP2
+Giao tiếp SCL (JP2)  | D22 (GPIO 22)       | Đường I2C Clock ➔ Nối D12 của ESP2
+Nguồn cấp VCC (+5V)  | VIN                 | Nguồn 5V từ LM317
+Đất chung (GND)      | GND                 | Đất chung GND
+WiFi SoftAP          | TẮT (WIFI_OFF)      | Chỉ ESP2 phát WiFi "Tu_Say_Dashboard"
+-----------------------------------------------------------------------------
+
+2. MẠCH HIỂN THỊ & DASHBOARD (ESP2_DASHBOARD - I2C MASTER - SOFT-AP ONLINE)
+-----------------------------------------------------------------------------
+Chức năng            | Chân cắm ESP32 DOIT | Ghi chú nối dây
+-----------------------------------------------------------------------------
+Đường I2C Data (SDA) | D13 (GPIO 13)       | Nối sang D21 (SDA Header LCD) của ESP1
+Đường I2C Clock (SCL)| D12 (GPIO 12)       | Nối sang D22 (SCL Header LCD) của ESP1
+Nguồn VCC (+5V)      | VIN                 | Nối trực tiếp từ Header 4 pin (cho LCD)
+Đất chung (GND)      | GND                 | Nối trực tiếp từ Header 4 pin (cho LCD)
+WiFi SoftAP          | BẬT                 | SSID: "Tu_Say_Dashboard" (192.168.4.1)
+-----------------------------------------------------------------------------
+
+=============================================================================
+SƠ ĐỒ VỊ TRÍ CẮM CHÂN TRÊN BOARD ESP32 DOIT (30 PIN - ESP1 CONTROL)
+=============================================================================
+
+  HÀNG BÊN TRÁI ESP DOIT                 |  HÀNG BÊN PHẢI ESP DOIT
+  -------------------------------------  |  -------------------------------------
+   1. EN   (Reset)                       |   1. D23
+   2. VP   (GPIO 36)                     |   2. D22 ➔ SCL (Header JP2) ➔ D12 ESP2
+   3. VN   (GPIO 39)                     |   3. TX0
+   4. D34                                |   4. RX0
+   5. D35  ➔ Jumper sang D4 (Mặt sau)   |   5. D21 ➔ SDA (Header JP2) ➔ D13 ESP2
+   6. D32  ➔ NÚT GIẢM (DOWN1)            |   6. D19
+   7. D33  ➔ NÚT TĂNG (UP1)              |   7. D18
+   8. D25                                |   8. D5
+   9. D26  ➔ KÍCH TRIAC SẤY (PWM/LED1)   |   9. TX2
+  10. D27  ➔ XUNG ZERO-CROSS (PC817)     |  10. RX2
+  11. D14  ➔ RELAY QUẠT (FAN)            |  11. D4  ➔ Jumper từ D35 sang (DS18B20)
+  12. D12                                |  12. D2  (LED Status)
+  13. D13                                |  13. D15 ➔ CÒI BÁO (BIP)
+  14. GND  ➔ ĐẤT GND                     |  14. GND ➔ ĐẤT GND ➔ Header 4 LCD ESP2
+  15. VIN  ➔ NGUỒN +5V (VCC)             |  15. 3.3V ➔ VIN 5V Header 4 LCD ESP2

@@ -1,0 +1,41 @@
+=============================================================================
+BẢN ĐỒ NỐI CHÂN ESP32 DOIT (TỦ SẤY THÔNG MINH)
+=============================================================================
+
+-----------------------------------------------------------------------------
+Chức năng linh kiện  | Chân cắm ESP32 DOIT | Trạng thái kích hoạt / Ghi chú
+-----------------------------------------------------------------------------
+Kích Triac Sấy (PWM) | D26 (GPIO 26)       | Active HIGH (Mức 1 để mở Triac)
+Relay Quạt (FAN)     | D14 (GPIO 14)       | Active LOW  (Mức 0 để BẬT quạt)
+Còi báo (BIP)        | D15 (GPIO 15)       | Active LOW  (Mức 0 để KÊU còi)
+Xung Zero-Cross      | D27 (GPIO 27)       | Tín hiệu ngắt từ PC817 (220V)
+Nút Tăng (UP1)       | D33 (GPIO 33)       | Active LOW  (Nhấn nối GND)
+Nút Giảm (DOWN1)     | D32 (GPIO 32)       | Active LOW  (Nhấn nối GND)
+Cảm biến LM35        | D35 (GPIO 35)       | Tín hiệu Analog
+Giao tiếp SDA (JP2)  | D21 (GPIO 21)       | Đường I2C Data
+Giao tiếp SCL (JP2)  | D22 (GPIO 22)       | Đường I2C Clock
+Nguồn cấp VCC (+5V)  | VIN                 | Nguồn 5V từ LM317
+Đất chung (GND)      | GND                 | Đất chung GND
+-----------------------------------------------------------------------------
+
+=============================================================================
+SƠ ĐỒ VỊ TRÍ CẮM CHÂN TRÊN BOARD ESP32 DOIT (30 PIN)
+=============================================================================
+
+  HÀNG BÊN TRÁI ESP DOIT                 |  HÀNG BÊN PHẢI ESP DOIT
+  -------------------------------------  |  -------------------------------------
+   1. EN   (Reset)                       |   1. D23
+   2. VP   (GPIO 36)                     |   2. D22 ➔ SCL (Header JP2)
+   3. VN   (GPIO 39)                     |   3. TX0
+   4. D34                                |   4. RX0
+   5. D35  ➔ CẢM BIẾN LM35               |   5. D21 ➔ SDA (Header JP2)
+   6. D32  ➔ NÚT GIẢM (DOWN1)            |   6. D19
+   7. D33  ➔ NÚT TĂNG (UP1)              |   7. D18
+   8. D25                                |   8. D5
+   9. D26  ➔ KÍCH TRIAC SẤY (PWM)        |   9. TX2
+  10. D27  ➔ XUNG ZERO-CROSS (PC817)     |  10. RX2
+  11. D14  ➔ RELAY QUẠT (FAN)            |  11. D4  (Đèn - Không dùng)
+  12. D12                                |  12. D2  (LED Status)
+  13. D13                                |  13. D15 ➔ CÒI BÁO (BIP)
+  14. GND  ➔ ĐẤT GND                     |  14. GND ➔ ĐẤT GND
+  15. VIN  ➔ NGUỒN +5V (VCC)             |  15. 3.3V
